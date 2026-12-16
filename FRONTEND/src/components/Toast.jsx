@@ -1,0 +1,1 @@
+import {X} from "lucide-react";export default function Toast({message,onClose}){return message?<div className="toast" role="status">{message}<button onClick={onClose} aria-label="Close"><X/></button></div>:null}

@@ -1,0 +1,1 @@
+import {TrendingDown} from "lucide-react";export default function Footer(){return <footer className="footer"><b><TrendingDown/> price<span className="brand-accent">wise</span></b><span>Shop smarter. Spend wiser.</span><span>© 2026 PriceWise</span></footer>}
